@@ -10,6 +10,30 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+   --font-roman: "Times New Roman", Times, serif;
+  --font-modern: Georgia, serif;
+  --font-sansClean: Arial, Helvetica, sans-serif;
+  --font-monoCode: "Courier New", monospace;
+  --font-cursiveStyle: cursive;
+  --font-fantasyStyle: fantasy;
+   /* Serif */
+  --font-times: "Times New Roman", serif;
+  --font-georgia: Georgia, serif;
+  --font-garamond: Garamond, serif;
+
+  /* Sans Serif */
+  --font-arial: Arial, sans-serif;
+  --font-helvetica: Helvetica, sans-serif;
+  --font-verdana: Verdana, sans-serif;
+  --font-tahoma: Tahoma, sans-serif;
+  --font-trebuchet: "Trebuchet MS", sans-serif;
+
+  /* Monospace */
+  --font-courier: "Courier New", monospace;
+  --font-consolas: Consolas, monospace;
+
+  /* Display */
+  --font-impact: Impact, sans-serif;
 }
 
 @media (prefers-color-scheme: dark) {
